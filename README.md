@@ -1,39 +1,75 @@
-# AI Engineering & Software Development
+# Artificial Intelligence & Data Science
 
-Python · Generative AI · LLM · Automation
+Data Science · Computer Vision · Machine Learning ·
+Deep Learning · Generative AI · Python
 
 ## À propos
 
-Développement de solutions d'intelligence artificielle
-appliquées à des problématiques concrètes, associant
-ingénierie logicielle, intégration de modèles,
-automatisation et qualité logicielle.
+Passionné par l'intelligence artificielle et ses applications,
+je m'intéresse particulièrement à la Data Science, au Machine
+Learning, au Deep Learning et à la Computer Vision.
 
-## Projet principal
+Mon objectif est de concevoir des solutions intelligentes
+répondant à des problématiques concrètes, en associant
+modélisation, expérimentation, analyse des résultats et
+ingénierie logicielle.
+
+Je m'intéresse également à l'IA générative, à l'intégration
+des modèles de langage et à l'automatisation de processus.
+
+## Domaines d'intérêt
+
+### Data Science & Machine Learning
+
+- Analyse et exploration de données
+- Modélisation prédictive
+- Apprentissage supervisé et non supervisé
+- Évaluation et optimisation de modèles
+
+### Deep Learning & Computer Vision
+
+- Réseaux de neurones
+- Traitement et analyse d'images
+- Classification et détection d'objets
+- Segmentation d'images
+
+### Generative AI & LLM
+
+- Intégration de modèles de langage
+- Prompt engineering
+- Génération de contenus structurés
+- Automatisation intelligente
+
+### Software Engineering & MLOps
+
+- Développement Python
+- Architecture logicielle et API
+- Conteneurisation et déploiement
+- Tests automatisés et intégration continue
+- Gestion et persistance des données
+
+## Projets
 
 ### [Job Assistant](https://github.com/edoduc/job-assistant)
 
-Application open source d'assistance à la recherche
-d'emploi et de personnalisation des candidatures.
+Application open source d'assistance intelligente à la
+recherche d'emploi et à la personnalisation des candidatures.
 
-- Import et extraction d'annonces d'emploi.
-- Analyse contextualisée par intelligence artificielle.
-- Génération de CV et lettres de motivation personnalisés.
-- Génération de messages aux recruteurs.
-- Suivi des candidatures.
-- Architecture conteneurisée et tests automatisés.
+Ce projet illustre une démarche complète de conception
+d'une application intégrant l'intelligence artificielle,
+depuis l'identification du besoin jusqu'au développement,
+aux tests et au déploiement.
 
-**Stack technique :** Python, FastAPI, OpenAI,
-PostgreSQL, SQLAlchemy, Docker Compose, LaTeX.
+**Principales fonctionnalités :**
 
-[Découvrir le projet et sa démonstration](https://github.com/edoduc/job-assistant)
+- Import et extraction d'annonces d'emploi
+- Analyse contextualisée de l'adéquation entre une offre
+  et un profil professionnel
+- Génération de CV, lettres de motivation et messages
+  aux recruteurs
+- Suivi des candidatures
 
-## Domaines techniques
+**Stack technique :** Python, FastAPI, OpenAI, PostgreSQL,
+SQLAlchemy, Pydantic, Docker Compose, LaTeX, GitHub Actions.
 
-- Intelligence artificielle et IA générative
-- Intégration de LLM et prompt engineering
-- Développement Python et API REST
-- Automatisation de processus
-- Architecture logicielle et bases de données
-- Conteneurisation et intégration continue
-- Tests et qualité logicielle
+[Découvrir le projet, sa démonstration et sa documentation](https://github.com/edoduc/job-assistant)
